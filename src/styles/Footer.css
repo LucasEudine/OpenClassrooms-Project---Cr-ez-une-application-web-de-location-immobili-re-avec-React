@@ -1,0 +1,18 @@
+.Footer {
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.kasa-logo-footer {
+    width: 100px;
+    height: auto;
+    padding-top: 40px;
+    padding-bottom: 10px;
+}
+
+.footer-text {
+    color: white;
+}

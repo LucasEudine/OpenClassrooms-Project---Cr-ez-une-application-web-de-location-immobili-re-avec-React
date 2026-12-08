@@ -1,0 +1,22 @@
+.Header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 30px 0;
+}
+
+.kasa-logo-header {
+    width: 135px;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+}
+
+.nav .nav-link {
+    text-decoration: none;
+    color: black;
+}

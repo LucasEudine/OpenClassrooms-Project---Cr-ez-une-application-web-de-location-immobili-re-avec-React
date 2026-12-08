@@ -1,11 +1,15 @@
 import Header from './components/Header/Header.jsx'
+import Footer from './components/Footer/Footer.jsx'
 import AppRouter from './router/Router.jsx'
 
 function App() {
   return (
     <>
-      <Header />
-      <AppRouter />
+      <div className='container'>
+        <Header />
+        <AppRouter />
+      </div>
+      <Footer />
     </>
   )
 }
