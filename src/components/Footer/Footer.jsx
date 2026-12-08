@@ -1,4 +1,4 @@
-import '../../styles/Footer.css'
+import '../../styles/Footer.scss'
 import logo from '../../assets/logo_footer.png'
 
 const Footer = () => {
