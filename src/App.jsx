@@ -1,7 +1,12 @@
+import Header from './components/Header/Header.jsx'
+import AppRouter from './router/Router.jsx'
+
 function App() {
   return (
-    <main>
-    </main>
+    <>
+      <Header />
+      <AppRouter />
+    </>
   )
 }
 
