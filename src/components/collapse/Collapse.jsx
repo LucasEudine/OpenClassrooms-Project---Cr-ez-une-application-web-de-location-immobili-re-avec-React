@@ -1,6 +1,6 @@
 import '../../styles/Collapse.scss'
 import { useState } from 'react';
-import collapse_close from '../../assets/collapse_close.png'
+import collapse from '../../assets/collapse.png'
 
 
 const Collapse = ({button_text, content}) => {
@@ -17,7 +17,7 @@ const Collapse = ({button_text, content}) => {
         <span>{button_text}</span>
         <img
             className={`collapse_arrow ${isOpen ? 'is-open' : ''}`}
-            src={collapse_close}
+            src={collapse}
             alt=""
         />
       </button>

@@ -1,0 +1,54 @@
+.slideshow_div {
+    position: relative;
+    width: 80%;
+    display: block;
+    margin: 0 auto;
+}
+
+.image_carrousel {
+    width: 100%;
+    height: 265px;
+    object-fit: cover;
+    animation: image-fade-in 0.3s ease;
+}
+
+@keyframes image-fade-in {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+.numero_image{
+    font-size: 13px;
+    color: white;
+    text-align: center;
+    position: relative;
+    bottom: 50px;
+}
+
+.precedent {
+    position: absolute;
+    top: 132.5px;
+    transform: translateY(-50%) rotate(-90deg);
+    background-color: transparent;
+    border: none;
+}
+
+.precedent img {
+    
+}
+
+.suivant {
+    position: absolute;
+    top: 132.5px;
+    right: 0%;
+    transform: translateY(-50%) rotate(90deg);
+    background-color: transparent;
+    border: none;
+}
+
+
