@@ -1,5 +1,7 @@
 function Logement() {
-  return <h1>Fiche logement</h1>
+  return (
+    <h1></h1>
+  )
 }
 
 export default Logement

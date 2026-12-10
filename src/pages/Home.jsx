@@ -1,5 +1,21 @@
-function Home() {
-  return <h1>Home</h1>
+import '../styles/Home.scss'
+import Banner from '../components/banner/Banner.jsx'
+import logements from '../data/logements.json'
+import Card from '../components/card/Card.jsx'
+
+const Home = () => {
+  return (
+    <div className="home_div">
+      <Banner />
+      <section className="home_section">
+        <div className="home_section_div">
+          {logements.map((logement) => (
+            <Card key={logement.id} logement={logement} />
+          ))}
+        </div>
+      </section>
+    </div>
+  )
 }
 
 export default Home
