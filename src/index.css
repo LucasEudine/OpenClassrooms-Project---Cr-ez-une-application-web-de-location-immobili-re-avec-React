@@ -1,5 +1,5 @@
 :root {
-  font-family: Arial, sans-serif;
+  font-family: Montserrat, sans-serif;
   color: #222;
   background: #fff;
 }
@@ -17,4 +17,8 @@ body {
 .container {
   padding-left: 40px;
   padding-right: 40px;
+}
+
+button {
+  font: inherit;
 }
