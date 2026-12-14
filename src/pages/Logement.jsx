@@ -1,12 +1,17 @@
 import '../styles/Logement.scss'
 import Slideshow from '../components/slideshow/Slideshow.jsx'
-import { useParams } from 'react-router-dom'
+import { Navigate, useParams } from 'react-router-dom'
 import logements from '../data/logements.json'
 import Collapse from '../components/collapse/Collapse.jsx'
 
 const Logement = ()  => {
   const { id } = useParams()
   const logement = logements.find((item) => item.id === id)
+
+  if (!logement) {
+    return <Navigate to="/404" replace />
+  }
+
   return (
     <div className='logement_maindiv'>
       <Slideshow pictures={logement.pictures} />
