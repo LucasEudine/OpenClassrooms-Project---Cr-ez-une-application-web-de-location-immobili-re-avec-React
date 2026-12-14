@@ -1,14 +1,15 @@
 .slideshow_div {
     position: relative;
-    width: 80%;
+    width: 100%;
     display: block;
     margin: 0 auto;
 }
 
 .image_carrousel {
     width: 100%;
-    height: 265px;
+    height: 400px;
     object-fit: cover;
+    border-radius: 15px;
     animation: image-fade-in 0.3s ease;
 }
 
@@ -26,13 +27,17 @@
     font-size: 13px;
     color: white;
     text-align: center;
-    position: relative;
-    bottom: 50px;
+    position: absolute;
+    right: 0;
+    bottom: 16px;
+    left: 0;
+    margin: 0;
 }
 
 .precedent {
     position: absolute;
-    top: 132.5px;
+    left: 0;
+    top: 200px;
     transform: translateY(-50%) rotate(-90deg);
     background-color: transparent;
     border: none;
@@ -44,7 +49,7 @@
 
 .suivant {
     position: absolute;
-    top: 132.5px;
+    top: 200px;
     right: 0%;
     transform: translateY(-50%) rotate(90deg);
     background-color: transparent;

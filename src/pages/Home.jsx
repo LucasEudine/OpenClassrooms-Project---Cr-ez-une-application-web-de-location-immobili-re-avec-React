@@ -7,7 +7,7 @@ import home_illustration from '../assets/home_illustration.png'
 const Home = () => {
   return (
     <div className="home_div">
-      <Banner image={home_illustration} />
+      <Banner image={home_illustration} title="Chez vous, partout et ailleurs" />
       <section className="home_section">
         <div className="home_section_div">
           {logements.map((logement) => (
