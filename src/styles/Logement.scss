@@ -105,6 +105,10 @@
     border-radius: 5px;
 }
 
+.logement_div_button .collapse {
+    width: 100%;
+}
+
 .logement_content {
     font-size: 14px;
     margin: 0 5px;
@@ -114,4 +118,54 @@
 .logement_content li {
     list-style: none;
     padding-left: 0;
+}
+
+@media (max-width: 560px) {
+    .logement_divcontent {
+        flex-direction: column;
+        gap: 16px;
+        margin-top: 15px;
+    }
+
+    .logement_div_left h1 {
+        font-size: 18px;
+    }
+
+    .logement_div_right {
+        flex-direction: row-reverse;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .logement_div_right p {
+        font-size: 12px;
+    }
+
+    .logement_div_right img {
+        width: 32px;
+        height: 32px;
+    }
+
+    .rating {
+        justify-content: flex-start;
+    }
+
+    .star {
+        font-size: 18px;
+    }
+
+    .logement_div_button {
+        flex-direction: column;
+        gap: 0;
+        margin-top: 10px;
+    }
+
+    .logement_div_button .collapse {
+        margin: 7px 0;
+    }
+
+    .logement_div_button .collapse_button {
+        padding: 8px 10px;
+        font-size: 13px;
+    }
 }

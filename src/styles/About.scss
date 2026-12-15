@@ -2,3 +2,25 @@
     margin: 0px;
     padding: 0px;
 }
+
+@media (max-width: 560px) {
+    .about_collapse {
+        margin-top: 18px;
+    }
+
+    .about_collapse .collapse {
+        width: 100%;
+        margin: 0 0 18px;
+    }
+
+    .about_collapse .collapse_button {
+        min-height: 28px;
+        padding: 6px 10px;
+        border-radius: 5px;
+        font-size: 13px;
+    }
+
+    .about_collapse .collapse_arrow {
+        width: 16px;
+    }
+}

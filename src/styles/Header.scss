@@ -21,3 +21,20 @@
     text-decoration: none;
     color: black;
 }
+
+
+@media (max-width: 560px) {
+  .Header {
+    align-items: center;
+    padding: 15px 0;
+  }
+
+  .kasa-logo-header {
+    width: 200px;
+  }
+
+  .nav .nav-link {
+    font-size: 18px;
+  }
+
+}
